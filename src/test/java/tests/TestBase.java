@@ -41,8 +41,7 @@ public class TestBase    {
         }
         else
         {
-           // browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setChannel("chrome").setHeadless(false));
-             browser = playwright.chromium().launch();
+            browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setChannel("chrome").setHeadless(true));
         }
         // https://eventhub.rahulshettyacademy.com/login
 
