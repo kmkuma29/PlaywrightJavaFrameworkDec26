@@ -1,0 +1,30 @@
+[
+  {
+    "titlePrefix": "Tech Conference 3",
+    "description": " third Annual technology conference for developers",
+    "city": "Hyderabad",
+    "venue": "HICC Convention center",
+    "dateTime": "2027-12-18T07:25",
+    "price": "1500",
+    "totalSeats": 3000,
+    "category": "Concert",
+    "fullName": "Rahul shetty",
+    "email": "rahul.student@example.com",
+    "phone": "9876543210"
+  },
+  {
+    "titlePrefix": "Tech Conference 2",
+    "description": "Second Annual technology conference for developers",
+    "city": "Hyderabad",
+    "venue": "HICC Convention center",
+    "dateTime": "2027-12-18T07:25",
+    "price": "1500",
+    "totalSeats": 3000,
+    "category": "Concert",
+    "fullName": "Rahul shetty kumar",
+    "email": "rahul.student@example.com",
+    "phone": "9876543210"
+  }
+
+
+]

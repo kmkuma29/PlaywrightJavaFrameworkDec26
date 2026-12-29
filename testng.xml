@@ -1,0 +1,14 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite  name="TestSuite" verbose="1" parallel="classes" thread-count="3">
+      <test name="RegressionTests">
+            <classes>
+                <class name="tests.FrameworkBuildDataDrivenTest" />
+                <class name="tests.MoreUIValidationTest"></class>
+                <class name="tests.UIValidationsContinuedTest"></class>
+                <class name="tests.MockWebTest"></class>
+            </classes>
+      </test>
+
+
+</suite>
